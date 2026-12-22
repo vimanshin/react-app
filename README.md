@@ -10,7 +10,7 @@
 
 | Компонент | Как используется |
 | --- | --- |
-| [Heading](src/components/Heading/Heading.jsx) | По умолчанию `h1` («Поиск»), при `level={2}` — `h2` для сообщения о пустой выдаче. |
+| [Heading](src/components/Heading/Heading.jsx) | `level` принимает целое число от 1 до 6: например, `level={3}` выводит `h3`. Без `level` выводится `h1`, при некорректном значении — `h2`. |
 | [Paragraph](src/components/Paragraph/Paragraph.jsx) | Обычный текст — 16 px, при `size="large"` — 20 px. |
 | [Button](src/components/Button/Button.jsx) | Кнопка «Искать» с `type="button"`, без обработчика. |
 

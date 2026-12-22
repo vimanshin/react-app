@@ -1,7 +1,8 @@
 import './Heading.css'
 
 export default function Heading({ level = 1, children }) {
-  const Tag = level === 2 ? 'h2' : 'h1'
+  const isValidLevel = Number.isInteger(level) && level >= 1 && level <= 6
+  const Tag = isValidLevel ? `h${level}` : 'h2'
 
   return <Tag className="heading">{children}</Tag>
 }
