@@ -1,19 +1,33 @@
-# React + Vite
+# Поиск фильмов · ДЗ №1 «Компоненты»
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Учебный проект на React и JavaScript. На примере экрана «Не найдено» показаны три компонента из [макета в Figma](https://www.figma.com/design/LvWta5YQsTHl1bRiR1CIlt/React-3?node-id=0-1&m=dev).
 
-Currently, two official plugins are available:
+[Задание PurpleSchool, урок 3.18](https://app.purpleschool.ru/courses/15/sections/211/lessons/1596) — сверстать и стилизовать компоненты. Экран статический: поле ввода, обработка нажатия и поиск фильмов в это задание не входят.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Компоненты
 
-## React Compiler
+Тексты задаются в [App.jsx](src/App.jsx) и передаются через `children`. Стили каждого компонента лежат рядом с его JSX-файлом.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+| Компонент | Как используется |
+| --- | --- |
+| [Heading](src/components/Heading/Heading.jsx) | По умолчанию `h1` («Поиск»), при `level={2}` — `h2` для сообщения о пустой выдаче. |
+| [Paragraph](src/components/Paragraph/Paragraph.jsx) | Обычный текст — 16 px, при `size="large"` — 20 px. |
+| [Button](src/components/Button/Button.jsx) | Кнопка «Искать» с `type="button"`, без обработчика. |
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+[App.css](src/App.css) задаёт расположение блоков, [index.css](src/index.css) — фон и шрифты. Poppins используется для латиницы, Open Sans — для кириллицы. Шрифты загружаются локально.
 
-## Expanding the ESLint configuration
+## Запуск
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Из корня проекта в терминале WebStorm:
+
+1. При первой установке — `pnpm install --frozen-lockfile`.
+2. Для разработки — `pnpm run dev`.
+3. Открой [localhost:5173](http://localhost:5173/) или адрес из строки `Local`, если порт занят.
+
+## Проверка
+
+- `pnpm run lint` — проверить код с помощью ESLint.
+- `pnpm run build` — собрать проект в `dist/`.
+- `pnpm run preview` — открыть локальный сервер для собранной версии.
+
+Чтобы проверить работу пропса, убери `size="large"` у второго `Paragraph` в `App.jsx`. Текст подсказки станет таким же по размеру, как описание под заголовком «Поиск».
