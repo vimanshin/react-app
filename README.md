@@ -15,7 +15,7 @@
 | [Layout](src/components/Layout/Layout.jsx) | Выводит шапку с меню и передаёт содержимое страницы в `main` через `children`. |
 | [Search](src/components/Search/Search.jsx) | Хранит строку `query` и флаг отправки `submitted` в `useState`. При изменении текста сбрасывает результат. |
 | [Input](src/components/Input/Input.jsx) | Управляемое поле: получает `value` и `onChange`, поддерживает подсказку и необязательную иконку. |
-| [Button](src/components/Button/Button.jsx) | Передаёт `onClick` нативной кнопке. Клик вызывает `handleSearch` в `Search`, а Enter в поле вызывает тот же обработчик через `onSubmit` формы. |
+| [Button](src/components/Button/Button.jsx) | По умолчанию `type="button"`. В `Search` используется `type="submit"`: клик по кнопке и Enter в поле запускают `handleSearch` через `onSubmit` формы. |
 
 [App.css](src/App.css) задаёт расположение блоков, [index.css](src/index.css) — фон и шрифты. Poppins используется для латиницы, Open Sans — для кириллицы. Шрифты загружаются локально.
 

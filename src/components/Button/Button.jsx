@@ -1,8 +1,8 @@
 import './Button.css'
 
-export default function Button({ children, onClick }) {
+export default function Button({ children, type = 'button', onClick }) {
   return (
-    <button className="button" type="button" onClick={onClick}>
+    <button className="button" type={type} onClick={onClick}>
       {children}
     </button>
   )

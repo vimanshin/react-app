@@ -31,7 +31,7 @@ export default function Search() {
           value={query}
           onChange={handleChange}
         />
-        <Button onClick={handleSearch}>Искать</Button>
+        <Button type="submit">Искать</Button>
       </form>
       <div role="status">
         {submitted && !query.trim() && (
