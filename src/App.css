@@ -1,24 +1,12 @@
-.search {
+.search-page {
   max-width: 1200px;
   margin: 0 auto;
-  padding: clamp(48px, 12vw, 160px) 24px 64px;
+  padding: clamp(32px, 6vw, 80px) 24px 64px;
 }
 
-.search__intro {
+.search-page__intro {
   display: grid;
-  justify-items: start;
   gap: 16px;
   max-width: 588px;
-}
-
-.search__intro .button {
-  margin-top: 12px;
-}
-
-.search__empty {
-  display: grid;
-  gap: 20px;
-  max-width: 640px;
-  margin: clamp(64px, 8vw, 104px) auto 0;
-  text-align: center;
+  margin-bottom: 24px;
 }

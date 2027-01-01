@@ -1,0 +1,27 @@
+.search {
+  display: grid;
+  grid-template-columns: minmax(0, 384px) auto;
+  align-items: center;
+  gap: 8px;
+  max-width: 511px;
+}
+
+.search__empty {
+  display: grid;
+  gap: 20px;
+  max-width: 640px;
+  margin: clamp(48px, 8vw, 100px) auto 0;
+  text-align: center;
+}
+
+.search__hint {
+  margin: 12px 0 0;
+  color: #c2c8d7;
+}
+
+@media (max-width: 480px) {
+  .search {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
